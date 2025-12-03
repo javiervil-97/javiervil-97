@@ -1,42 +1,48 @@
+<div align="center">
 👋 ¡Hola! Soy Javier Villegas
-🚀 Desarrollador de Software | Odoo Developer | En constante aprendizaje
+🚀 Desarrollador de Software & Odoo Developer
 
-Soy un desarrollador en crecimiento con experiencia en Java, Python, JavaScript, bases de datos SQL, y herramientas como Git.
-Actualmente trabajo en Pymtech Solutions, donde desarrollo módulos para Odoo y doy soporte técnico a clientes.
+Apasionado por la tecnología, el desarrollo de soluciones útiles y el aprendizaje constante.
+Actualmente trabajo en Pymtech Solutions desarrollando módulos para Odoo y dando soporte técnico.
 
-Me apasiona la tecnología, el aprendizaje continuo y crear soluciones que aporten valor real.
-
-🧰 Tecnologías y herramientas
-
-Lenguajes: Java · Python · JavaScript
-
-Bases de datos: SQL · MongoDB
-
-Frameworks / Plataformas: Odoo · .NET · Android
-
-Herramientas: Git · Visual Studio Code · IntelliJ · Android Studio
-
-🔭 Actualmente trabajando en...
+🧰 Tecnologías
+</div> <p align="center"> <img src="https://skillicons.dev/icons?i=java,python,javascript,cs,git,androidstudio,vscode,idea" /> <br/> <img src="https://skillicons.dev/icons?i=mysql,mongodb,linux" /> </p>
+<div align="center">
+🔭 Actualmente trabajando en
+</div>
 
 Desarrollo de módulos para Odoo 16/17/18
 
 Personalización y optimización del ERP
 
-Proyectos personales y académicos en Android, .NET y MVC
+Proyectos en Android, .NET, C#, MVC
 
-🌱 Aprendiendo ahora
+Mejora continua de arquitectura y buenas prácticas
+
+<div align="center">
+🌱 Aprendiendo
+</div>
 
 Patrones de diseño
 
-Arquitecturas limpias
+Arquitectura limpia
 
 Integraciones avanzadas en Odoo
 
 Desarrollo multiplataforma
 
+<div align="center">
 
-📫 ¿Hablamos?
+<div align="center">
+📫 Contacto
 
-Email: j.villegas.gualiss@gmail.com
+<a href="mailto:j.villegas.gualiss@gmail.com">📧 Email</a> •
+<a href="https://www.linkedin.com/in/javier-villegas-gualis/">🔗 LinkedIn</a>
 
-LinkedIn: https://www.linkedin.com/in/javier-villegas-gualis/
+</div>
+<div align="center">
+⭐ ¡Gracias por visitar mi perfil! ⭐
+
+Si quieres colaborar o revisar mis proyectos, ¡estaré encantado de conectar!
+
+</div>
